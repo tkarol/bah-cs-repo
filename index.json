@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "totals": {
     "customers": 3,
     "by_band": {
@@ -27,12 +27,12 @@
       "lifecycle_stage": "presales",
       "phase": "presales",
       "stage_entered": "2026-07-28",
-      "days_in_stage": 133,
+      "days_in_stage": 134,
       "contract": {
         "value_annual": 1900000,
         "start": "2026-11-01",
         "end": "2027-10-31",
-        "days_to_renewal": 327
+        "days_to_renewal": 326
       },
       "accountable_owner": "m.okafor@bah.com",
       "delivery_lead": null,
@@ -47,7 +47,7 @@
             "fired": true,
             "points": 25,
             "severity": "high",
-            "detail": "No contact in 88d; strategic cadence is 14d.",
+            "detail": "No contact in 89d; strategic cadence is 14d.",
             "since": "2026-09-11",
             "refs": [
               "customers/harbor-point-health/touchpoints/2026-09-11-technical.md"
@@ -79,7 +79,7 @@
             "fired": true,
             "points": 8,
             "severity": "medium",
-            "detail": "133d in \"presales\", 13d beyond the 120d band.",
+            "detail": "134d in \"presales\", 14d beyond the 120d band.",
             "since": "2026-07-28",
             "refs": [
               "customers/harbor-point-health/customer.yaml"
@@ -111,7 +111,7 @@
             "fired": false,
             "points": 0,
             "severity": "low",
-            "detail": "Renewal 327d out; no plan required yet.",
+            "detail": "Renewal 326d out; no plan required yet.",
             "since": null,
             "refs": []
           }
@@ -126,7 +126,7 @@
         "stakeholders": 1
       },
       "last_contact": "2026-09-11",
-      "days_since_contact": 88,
+      "days_since_contact": 89,
       "cadence_days": 14,
       "handoff": null,
       "renewal_on_file": false
@@ -138,12 +138,12 @@
       "lifecycle_stage": "steady_state",
       "phase": "postsales",
       "stage_entered": "2026-02-10",
-      "days_in_stage": 301,
+      "days_in_stage": 302,
       "contract": {
         "value_annual": 2400000,
         "start": "2026-02-01",
         "end": "2027-01-31",
-        "days_to_renewal": 54
+        "days_to_renewal": 53
       },
       "accountable_owner": "r.chen@bah.com",
       "delivery_lead": "r.chen@bah.com",
@@ -158,7 +158,7 @@
             "fired": true,
             "points": 25,
             "severity": "high",
-            "detail": "No contact in 89d; strategic cadence is 14d.",
+            "detail": "No contact in 90d; strategic cadence is 14d.",
             "since": "2026-09-10",
             "refs": [
               "customers/meridian-health/touchpoints/2026-09-10-qbr.md"
@@ -220,7 +220,7 @@
             "fired": true,
             "points": 20,
             "severity": "high",
-            "detail": "Renewal in 54d with no renewal.yaml on file.",
+            "detail": "Renewal in 53d with no renewal.yaml on file.",
             "since": "2027-01-31",
             "refs": [
               "customers/meridian-health/customer.yaml"
@@ -237,7 +237,7 @@
         "stakeholders": 1
       },
       "last_contact": "2026-09-10",
-      "days_since_contact": 89,
+      "days_since_contact": 90,
       "cadence_days": 14,
       "handoff": null,
       "renewal_on_file": false
@@ -249,12 +249,12 @@
       "lifecycle_stage": "handoff",
       "phase": "handoff",
       "stage_entered": "2026-07-02",
-      "days_in_stage": 159,
+      "days_in_stage": 160,
       "contract": {
         "value_annual": 3100000,
         "start": "2026-07-01",
         "end": "2028-06-30",
-        "days_to_renewal": 570
+        "days_to_renewal": 569
       },
       "accountable_owner": "l.novak@bah.com",
       "delivery_lead": "l.novak@bah.com",
@@ -269,7 +269,7 @@
             "fired": true,
             "points": 25,
             "severity": "high",
-            "detail": "No contact in 91d; strategic cadence is 14d.",
+            "detail": "No contact in 92d; strategic cadence is 14d.",
             "since": "2026-09-08",
             "refs": [
               "customers/vertex-defense/touchpoints/2026-09-08-exec.md"
@@ -306,7 +306,7 @@
             "fired": true,
             "points": 16,
             "severity": "high",
-            "detail": "159d in \"handoff\", 138d beyond the 21d band.",
+            "detail": "160d in \"handoff\", 139d beyond the 21d band.",
             "since": "2026-07-02",
             "refs": [
               "customers/vertex-defense/customer.yaml"
@@ -318,7 +318,7 @@
             "fired": true,
             "points": 8,
             "severity": "medium",
-            "detail": "1 open risk. Oldest: \"Delivery team clearance processing may slip past the kickoff date\" (medium) open 151d.",
+            "detail": "1 open risk. Oldest: \"Delivery team clearance processing may slip past the kickoff date\" (medium) open 152d.",
             "since": "2026-07-10",
             "refs": [
               "customers/vertex-defense/risks/vertex-clearance-timeline.yaml"
@@ -330,7 +330,7 @@
             "fired": true,
             "points": 15,
             "severity": "high",
-            "detail": "Ownership transferred to l.novak@bah.com 102d ago, not yet acknowledged.",
+            "detail": "Ownership transferred to l.novak@bah.com 103d ago, not yet acknowledged.",
             "since": "2026-08-28",
             "refs": [
               "customers/vertex-defense/customer.yaml"
@@ -342,7 +342,7 @@
             "fired": false,
             "points": 0,
             "severity": "low",
-            "detail": "Renewal 570d out; no plan required yet.",
+            "detail": "Renewal 569d out; no plan required yet.",
             "since": null,
             "refs": []
           }
@@ -357,7 +357,7 @@
         "stakeholders": 1
       },
       "last_contact": "2026-09-08",
-      "days_since_contact": 91,
+      "days_since_contact": 92,
       "cadence_days": 14,
       "handoff": {
         "total": 8,
