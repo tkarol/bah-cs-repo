@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-19",
-  "count": 10,
+  "as_of": "2026-12-20",
+  "count": 11,
   "exceptions": [
     {
       "key": "vertex-defense:past_due_commitments",
@@ -16,11 +16,30 @@
       "severity": "critical",
       "points": 30,
       "since": "2026-09-30",
-      "age_days": 80,
+      "age_days": 81,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/commitments/vertex-dedicated-architect.yaml",
         "customers/vertex-defense/commitments/vertex-fedramp-roadmap.yaml"
+      ]
+    },
+    {
+      "key": "harbor-point-health:past_due_commitments",
+      "slug": "harbor-point-health",
+      "customer": "Harbor Point Health Network",
+      "tier": "strategic",
+      "lifecycle_stage": "presales",
+      "accountable_owner": "m.okafor@bah.com",
+      "signal": "past_due_commitments",
+      "label": "Past-due commitments",
+      "detail": "1 commitment past due, including a contractual one. Oldest: \"HL7 v2 interface to their existing EHR, live before go-live\" due 2026-12-19.",
+      "severity": "critical",
+      "points": 20,
+      "since": "2026-12-19",
+      "age_days": 1,
+      "arr": 1900000,
+      "refs": [
+        "customers/harbor-point-health/commitments/harbor-hl7-interface.yaml"
       ]
     },
     {
@@ -32,11 +51,11 @@
       "accountable_owner": "l.novak@bah.com",
       "signal": "contact_decay",
       "label": "Contact decay",
-      "detail": "No contact in 102d; strategic cadence is 14d.",
+      "detail": "No contact in 103d; strategic cadence is 14d.",
       "severity": "high",
       "points": 25,
       "since": "2026-09-08",
-      "age_days": 102,
+      "age_days": 103,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/touchpoints/2026-09-08-exec.md"
@@ -51,11 +70,11 @@
       "accountable_owner": "r.chen@bah.com",
       "signal": "contact_decay",
       "label": "Contact decay",
-      "detail": "No contact in 100d; strategic cadence is 14d.",
+      "detail": "No contact in 101d; strategic cadence is 14d.",
       "severity": "high",
       "points": 25,
       "since": "2026-09-10",
-      "age_days": 100,
+      "age_days": 101,
       "arr": 2400000,
       "refs": [
         "customers/meridian-health/touchpoints/2026-09-10-qbr.md"
@@ -70,11 +89,11 @@
       "accountable_owner": "m.okafor@bah.com",
       "signal": "contact_decay",
       "label": "Contact decay",
-      "detail": "No contact in 99d; strategic cadence is 14d.",
+      "detail": "No contact in 100d; strategic cadence is 14d.",
       "severity": "high",
       "points": 25,
       "since": "2026-09-11",
-      "age_days": 99,
+      "age_days": 100,
       "arr": 1900000,
       "refs": [
         "customers/harbor-point-health/touchpoints/2026-09-11-technical.md"
@@ -93,7 +112,7 @@
       "severity": "high",
       "points": 22,
       "since": "2026-07-23",
-      "age_days": 149,
+      "age_days": 150,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/handoff.yaml"
@@ -108,7 +127,7 @@
       "accountable_owner": "r.chen@bah.com",
       "signal": "renewal_exposure",
       "label": "Renewal exposure",
-      "detail": "Renewal in 43d with no renewal.yaml on file.",
+      "detail": "Renewal in 42d with no renewal.yaml on file.",
       "severity": "high",
       "points": 20,
       "since": "2027-01-31",
@@ -127,11 +146,11 @@
       "accountable_owner": "l.novak@bah.com",
       "signal": "stage_stagnation",
       "label": "Stage stagnation",
-      "detail": "170d in \"handoff\", 149d beyond the 21d band.",
+      "detail": "171d in \"handoff\", 150d beyond the 21d band.",
       "severity": "high",
       "points": 16,
       "since": "2026-07-02",
-      "age_days": 170,
+      "age_days": 171,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/customer.yaml"
@@ -146,11 +165,11 @@
       "accountable_owner": "l.novak@bah.com",
       "signal": "ownership_gap",
       "label": "Ownership gap",
-      "detail": "Ownership transferred to l.novak@bah.com 113d ago, not yet acknowledged.",
+      "detail": "Ownership transferred to l.novak@bah.com 114d ago, not yet acknowledged.",
       "severity": "high",
       "points": 15,
       "since": "2026-08-28",
-      "age_days": 113,
+      "age_days": 114,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/customer.yaml"
@@ -165,11 +184,11 @@
       "accountable_owner": "l.novak@bah.com",
       "signal": "risk_aging",
       "label": "Risk aging",
-      "detail": "1 open risk. Oldest: \"Delivery team clearance processing may slip past the kickoff date\" (medium) open 162d.",
+      "detail": "1 open risk. Oldest: \"Delivery team clearance processing may slip past the kickoff date\" (medium) open 163d.",
       "severity": "medium",
       "points": 8,
       "since": "2026-07-10",
-      "age_days": 162,
+      "age_days": 163,
       "arr": 3100000,
       "refs": [
         "customers/vertex-defense/risks/vertex-clearance-timeline.yaml"
@@ -184,11 +203,11 @@
       "accountable_owner": "m.okafor@bah.com",
       "signal": "stage_stagnation",
       "label": "Stage stagnation",
-      "detail": "144d in \"presales\", 24d beyond the 120d band.",
+      "detail": "145d in \"presales\", 25d beyond the 120d band.",
       "severity": "medium",
       "points": 8,
       "since": "2026-07-28",
-      "age_days": 144,
+      "age_days": 145,
       "arr": 1900000,
       "refs": [
         "customers/harbor-point-health/customer.yaml"
